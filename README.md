@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Geres </h1>
-<h3 align="center">Solution-Finder</h3>
+<h1>Hi, I'm Geres </h1>
+<h3>Solution-Finder</h3>
 
 ---
 
