@@ -10,5 +10,5 @@
 ### Connect with me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-black?style=flat-square&logo=linkedin)](https://linkedin.com/in/geres-maria-gutierrez-b4416441b)
 [![Instagram](https://img.shields.io/badge/-Instagram-black?style=flat-square&logo=instagram)](https://instagram.com/ssolmiles)
-[![Personal Email](https://img.shields.io/badge/-Personal-black?style=flat-square&logo=gmail)](mailto:Xaiean2@gmail.com)
-[![Work Email](https://img.shields.io/badge/-Work-black?style=flat-square&logo=gmail)](mailto:gdmiles.109@gmail.com)
+[![Personal Email](https://img.shields.io/badge/-Personal-black?style=flat-square&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=Xaiean2@gmail.com)
+[![Work Email](https://img.shields.io/badge/-Work-black?style=flat-square&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=gdmiles.109@gmail.com)
