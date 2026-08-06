@@ -1,7 +1,5 @@
-# ssolmiles
-Profile 
+### Hi, I'm Geres
 
-### Hi, I'm Geres 👋
 Solution-Finder
 
 - Data Science enthusiast
