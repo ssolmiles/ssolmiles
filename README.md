@@ -1,7 +1,7 @@
 <h1>Hi, I'm Geres </h1>
 <h4>Solution-Finder</h4>
 
----
+
 - Data Science enthusiast
 - Undergraduate: Information Technology, Polytechnic University of the Philippines
 - Based in San Pedro, Laguna
