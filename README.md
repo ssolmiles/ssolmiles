@@ -1,5 +1,5 @@
 <h1>Hi, I'm Geres </h1>
-<h3>Solution-Finder</h3>
+<h4>Solution-Finder</h4>
 
 ---
 - Data Science enthusiast
