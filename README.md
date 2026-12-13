@@ -2,7 +2,7 @@
 <h4>Solution-Finder</h4>
 
 
-- Data Science enthusiast
+- Data Science and Cybersecurity enthusiast
 - Undergraduate: Information Technology, Polytechnic University of the Philippines
 - Based in San Pedro, Laguna
 - Open to job opportunities
